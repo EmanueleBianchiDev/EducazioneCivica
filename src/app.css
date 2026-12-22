@@ -1,0 +1,122 @@
+/* ===== Design system =====
+   Colori ripresi dalla base originale (Sito1: rosso #b3001b e blu #005ea8),
+   con tema scuro ispirato alla "modalità PRO" di Sito2. */
+
+:root {
+	--rosso: #b3001b;
+	--blu: #005ea8;
+	--blu-scuro: #002f5f;
+	--sfondo: #f4f6f8;
+	--superficie: #ffffff;
+	--superficie-2: #eef3f8;
+	--testo: #1c2733;
+	--testo-2: #54677a;
+	--bordo: #d9e2ec;
+	--ombra: 0 10px 30px rgba(0, 47, 95, 0.1);
+	--raggio: 18px;
+}
+
+html[data-theme='dark'] {
+	--sfondo: #0b1020;
+	--superficie: #141b31;
+	--superficie-2: #1b2542;
+	--testo: #eef2f8;
+	--testo-2: #a9b8cc;
+	--bordo: #2a3757;
+	--ombra: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+	background: var(--sfondo);
+	color: var(--testo);
+	line-height: 1.65;
+	transition:
+		background 0.35s ease,
+		color 0.35s ease;
+}
+
+a {
+	color: var(--blu);
+}
+
+html[data-theme='dark'] a {
+	color: #7db8e8;
+}
+
+.contenitore {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+.pulsante {
+	display: inline-block;
+	padding: 12px 22px;
+	border-radius: 999px;
+	border: none;
+	cursor: pointer;
+	font: inherit;
+	font-weight: 600;
+	text-decoration: none;
+	background: var(--rosso);
+	color: #fff;
+	transition:
+		transform 0.2s ease,
+		opacity 0.2s ease;
+}
+
+.pulsante:hover {
+	transform: translateY(-2px);
+	opacity: 0.92;
+}
+
+.pulsante.secondario {
+	background: var(--superficie-2);
+	color: var(--testo);
+	border: 1px solid var(--bordo);
+}
+
+.chip {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 999px;
+	background: var(--superficie-2);
+	border: 1px solid var(--bordo);
+	color: var(--testo-2);
+	font-size: 0.82rem;
+	font-weight: 600;
+}
+
+.sezione-titolo {
+	font-size: clamp(1.5rem, 3vw, 2rem);
+	margin-bottom: 8px;
+}
+
+.sezione-sottotitolo {
+	color: var(--testo-2);
+	max-width: 720px;
+	margin-bottom: 28px;
+}
+
+@media print {
+	header.sito,
+	footer.sito,
+	.nascondi-stampa {
+		display: none !important;
+	}
+	body {
+		background: #fff;
+		color: #000;
+	}
+}
