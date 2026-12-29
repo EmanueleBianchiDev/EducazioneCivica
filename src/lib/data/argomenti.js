@@ -23,49 +23,8 @@ export const anni = [
 		titolo: 'Terzo anno',
 		tema: 'Legalità, mafia e cittadinanza digitale',
 		descrizione:
-			'In terza è iniziato il mio percorso di Educazione Civica. Con Italiano abbiamo affrontato il tema della mafia: le sue origini, la figura di Francesca Morvillo e gli incontri con il movimento Agende Rosse. Con Informatica, invece, ho realizzato un programma in C per calcolare il codice fiscale. Ripensandoci ora che sono in quinta, è stato l’anno in cui ho capito che la legalità non è un argomento da libro, ma qualcosa che riguarda la vita di tutti i giorni.',
+			'In terza è iniziato il mio percorso di Educazione Civica. Con Italiano abbiamo affrontato il tema della mafia: le sue origini, la figura di Francesca Morvillo e gli incontri con il movimento Agende Rosse. Con Informatica, invece, ho realizzato un programma in C per calcolare il codice fiscale e, con TPSI e Sistemi, ho lavorato sulla sicurezza delle password. Ripensandoci ora che sono in quinta, è stato l’anno in cui ho capito che la legalità non è un argomento da libro, ma qualcosa che riguarda la vita di tutti i giorni.',
 		argomenti: [
-			{
-				slug: 'legalita',
-				icona: '⚖️',
-				materia: 'Educazione Civica',
-				titolo: 'Legalità',
-				sottotitolo: 'Le regole come base della convivenza',
-				descrizione:
-					'Il punto di partenza di tutto il percorso: che cosa significa rispettare le regole e perché la legalità riguarda ognuno di noi, non solo i tribunali.',
-				concetti: ['Diritti e doveri', 'Regole', 'Responsabilità', 'Cittadinanza attiva'],
-				immagine: {
-					src: '/images/legalita.png',
-					alt: 'La bilancia della giustizia in un’aula di tribunale',
-					didascalia: 'La bilancia della giustizia, simbolo dell’uguaglianza davanti alla legge.',
-					fonte: 'Mister Lex',
-					fonteUrl: 'https://www.misterlex.it/doc/giudizio-universale/'
-				},
-				sezioni: [
-					{
-						titolo: 'Che cos’è la legalità',
-						paragrafi: [
-							'Quando in terza abbiamo iniziato a parlare di legalità, pensavo fosse un tema lontano, roba da giudici e avvocati. Invece ho capito che la legalità è il principio per cui tutti, cittadini e istituzioni, devono rispettare le leggi, e che le regole non servono a limitare la nostra libertà ma a proteggerla: senza regole condivise vincerebbe sempre il più forte.',
-							'Essere cittadini significa conoscere i propri diritti, ma anche i propri doveri: rispettare i beni comuni, non danneggiare gli altri, pagare le tasse e partecipare alla vita della comunità. Ora che sono in quinta e ho compiuto diciott’anni, questo per me significa anche poter votare: un diritto che prima vedevo come una cosa da adulti e che adesso sento come una responsabilità mia.'
-						]
-					},
-					{
-						titolo: 'La legalità nella vita quotidiana',
-						paragrafi: [
-							'La cosa che mi è rimasta più impressa è che la legalità comincia dalle piccole cose: rispettare le regole della scuola, non copiare, non scaricare contenuti pirata, rispettare il codice della strada e prendersi cura degli spazi pubblici. Chi si abitua a “fare il furbo” nelle piccole cose, alla fine accetta l’illegalità anche in quelle grandi.',
-							'Un altro aspetto importante è non restare indifferenti: segnalare un comportamento scorretto o aiutare chi è in difficoltà sono gesti semplici, ma sono proprio quelli che rendono una comunità più giusta.'
-						]
-					},
-					{
-						titolo: 'Il legame con la Costituzione',
-						paragrafi: [
-							'Alla base di tutto c’è la Costituzione. L’articolo 3 dice che tutti i cittadini sono uguali davanti alla legge, mentre l’articolo 54 ci ricorda che dobbiamo essere fedeli alla Repubblica e osservarne la Costituzione e le leggi. In terza erano solo articoli da studiare; oggi li leggo come le regole del gioco della nostra democrazia.'
-						]
-					}
-				],
-				riflessione:
-					'Ripensando a questo argomento da studente di quinta, mi rendo conto che la legalità non riguarda solo i grandi reati di cui parlano i telegiornali, ma le scelte di ogni giorno. Rispettare le regole conviene a tutti, perché crea fiducia tra le persone e rende la società più sicura e più giusta.'
-			},
 			{
 				slug: 'mafia-in-italia',
 				icona: '🕊️',
@@ -262,6 +221,42 @@ export const anni = [
 					}
 				]
 			}
+,
+			{
+				slug: 'password-security',
+				icona: '🔐',
+				materia: 'TPSI e Sistemi',
+				titolo: 'Password Security',
+				sottotitolo: 'Proteggere i propri account (slide e relazione)',
+				descrizione:
+					'In terza, in TPSI e Sistemi, ho lavorato sulla sicurezza delle password, con slide e relazione: come vengono attaccati gli account e come difendersi.',
+				concetti: ['Password', 'Autenticazione a due fattori', 'Phishing', 'Password manager', 'Privacy'],
+				immagine: {
+					src: '/images/password-security.png',
+					alt: 'Illustrazione di una password protetta da un lucchetto',
+					didascalia: 'Una password è la chiave dei nostri account: se è debole o riutilizzata, la porta resta aperta.',
+					fonte: 'Wikimedia Commons',
+					fonteUrl: 'https://en.wikibooks.org/wiki/File:Password.svg'
+				},
+				sezioni: [
+					{
+						titolo: 'Il lavoro svolto',
+						paragrafi: [
+							'In terza, in TPSI e Sistemi, ho approfondito la sicurezza delle password preparando slide e una relazione. Prima di quel lavoro usavo password simili per quasi tutti gli account, come fanno in tanti: è comodo, ma è proprio l’errore più pericoloso.',
+							'Ho studiato come avvengono gli attacchi più comuni: gli attacchi a dizionario e a forza bruta, che provano milioni di combinazioni; il credential stuffing, che riutilizza password rubate da altri siti; e il phishing, che non attacca il computer ma la persona, convincendola a consegnare le proprie credenziali.'
+						]
+					},
+					{
+						titolo: 'Come proteggersi',
+						paragrafi: [
+							'Le difese sono semplici ma vanno applicate tutte: password lunghe e diverse per ogni servizio, meglio se sono frasi; un password manager per non doverle ricordare tutte; e soprattutto l’autenticazione a due fattori, che aggiunge un secondo controllo anche se la password viene rubata.',
+							'La parte tecnica è solo metà del problema: l’altra metà siamo noi. Controllare l’indirizzo di chi ci scrive, non cliccare link sospetti e non inserire credenziali da pagine raggiunte tramite messaggi sono abitudini di cittadinanza digitale.'
+						]
+					}
+				],
+				riflessione:
+					'Da quel lavoro ho cambiato le mie abitudini: password diverse, gestore di password e due fattori sugli account importanti. Ora che sono in quinta capisco che la sicurezza informatica non è solo una materia tecnica: è il modo in cui proteggiamo la nostra identità, i nostri dati e la nostra vita online.'
+			}
 		]
 	},
 	{
@@ -270,7 +265,7 @@ export const anni = [
 		titolo: 'Quarto anno',
 		tema: 'Diritti, rispetto e nuove dipendenze',
 		descrizione:
-			'In quarta il percorso si è spostato sui diritti delle persone e sui problemi della società di oggi: la violenza di genere in Italiano, la figura di Roberto Saviano, il gioco d’azzardo in Informatica e il proibizionismo in Inglese. È stato l’anno in cui ho capito che l’Educazione Civica parla di cose che succedono intorno a noi, ogni giorno.',
+			'In quarta il percorso si è spostato sui diritti delle persone e sui problemi della società di oggi: la violenza di genere in Italiano, il libro “L’amore mio non muore” di Roberto Saviano, i progetti Patente e Ludopatia in Informatica, il proibizionismo e i problemi sociali ed etici dell’informatica in Inglese e l’alimentazione in Scienze motorie. È stato l’anno in cui ho capito che l’Educazione Civica parla di cose che succedono intorno a noi, ogni giorno.',
 		argomenti: [
 			{
 				slug: 'violenza-di-genere',
@@ -338,47 +333,86 @@ export const anni = [
 				]
 			},
 			{
-				slug: 'saviano',
-				icona: '✍️',
+				slug: 'amore-mio-non-muore',
+				icona: '📖',
 				materia: 'Italiano',
-				titolo: 'Roberto Saviano',
-				sottotitolo: 'Raccontare la mafia con la scrittura',
+				titolo: '“L’amore mio non muore”',
+				sottotitolo: 'Roberto Saviano e la storia di Rossella Casini',
 				descrizione:
-					'Lo scrittore e giornalista Roberto Saviano ha raccontato la camorra nel libro “Gomorra”, pagando il suo coraggio con una vita sotto scorta: un esempio di libertà di parola e di impegno civile.',
-				concetti: ['Gomorra', 'Camorra', 'Libertà di stampa', 'Scorta', 'Coraggio civile'],
+					'In quarta, in Italiano, abbiamo affrontato “L’amore mio non muore” di Roberto Saviano: la storia vera di Rossella Casini, vittima della ’ndrangheta.',
+				concetti: ['Roberto Saviano', 'Rossella Casini', '’Ndrangheta', 'Violenza di genere', 'Memoria'],
 				immagine: {
-					src: '/images/saviano.jpg',
-					alt: 'Ritratto dello scrittore Roberto Saviano',
-					didascalia: 'Roberto Saviano, scrittore e giornalista autore di “Gomorra”.',
-					fonte: 'Todo Literatura',
-					fonteUrl:
-						'https://www.todoliteratura.es/noticia/58897/presentaciones/roberto-saviano:-la-lucha-contra-la-mafia-es-una-guerra-perdida.html'
+					src: '/images/amore-mio-non-muore.jpg',
+					alt: 'Copertina del libro “L’amore mio non muore” di Roberto Saviano, con il volto di Rossella Casini',
+					didascalia: 'La copertina del libro: il volto di Rossella Casini, dalla foto del suo libretto universitario.',
+					fonte: 'Un libro tira l’altro',
+					fonteUrl: 'https://www.unlibrotiralaltroovveroilpassaparoladeilibri.it/lamore-mio-non-muore-roberto-saviano/'
 				},
 				sezioni: [
 					{
-						titolo: 'Chi è Roberto Saviano',
+						titolo: 'La storia di Rossella Casini',
 						paragrafi: [
-							'Roberto Saviano è uno scrittore e giornalista nato a Napoli nel 1979. Nel 2006 ha pubblicato “Gomorra”, un libro-inchiesta che racconta il funzionamento della camorra, l’organizzazione mafiosa campana, e i suoi affari: dalla droga ai rifiuti tossici, fino al controllo del territorio.',
-							'Il libro ha avuto un successo enorme in tutto il mondo ed è diventato anche un film e una serie televisiva, portando il tema della camorra all’attenzione di milioni di persone che prima non ne sapevano quasi nulla.'
+							'In quarta, in Italiano, abbiamo affrontato “L’amore mio non muore”, il romanzo di Roberto Saviano uscito nel 2025. Racconta la storia vera di Rossella Casini, una studentessa fiorentina di poco più di vent’anni che alla fine degli anni Settanta si innamora di Francesco, uno studente calabrese la cui famiglia è legata a una potente cosca della Piana di Gioia Tauro.',
+							'Quando Rossella capisce in che mondo è finita, trova il coraggio di denunciare. Il 22 febbraio 1981 scompare e non viene più ritrovata: lo Stato la riconosce come vittima della ’ndrangheta, ma il suo corpo non è mai stato ritrovato.'
 						]
 					},
 					{
-						titolo: 'Il prezzo della verità',
+						titolo: 'Perché si collega alla violenza di genere',
 						paragrafi: [
-							'Dopo la pubblicazione di “Gomorra”, Saviano ha ricevuto minacce di morte dalla camorra e dal 2006 vive sotto scorta, con la protezione permanente delle forze dell’ordine. Questo significa non poter vivere una vita normale: ogni spostamento deve essere pianificato e controllato, da quasi vent’anni.',
-							'Nonostante questo, Saviano ha continuato a scrivere e a parlare in pubblico, convinto che raccontare la criminalità sia il modo migliore per combatterla.'
-						]
-					},
-					{
-						titolo: 'Perché è un tema di Educazione Civica',
-						paragrafi: [
-							'La storia di Saviano riguarda la libertà di espressione, garantita dall’articolo 21 della Costituzione: in una democrazia, giornalisti e scrittori devono poter raccontare la realtà senza paura. Quando questo non succede, a rimetterci siamo tutti noi cittadini, perché restiamo senza informazioni.',
-							'Mi ha colpito anche il collegamento con il percorso di terza: le mafie temono la luce dei riflettori, perché vivono di silenzio e omertà. La parola, un libro, un articolo possono essere armi potenti contro di loro.'
+							'Questo libro si lega al lavoro sulla violenza di genere: Rossella non è solo una vittima di mafia, è una giovane donna che ha pagato con la vita il tentativo di liberarsi da un legame che la stava distruggendo. Saviano la racconta senza ridurla a un nome in un elenco: le restituisce la sua età, i suoi sogni e il suo coraggio.',
+							'Mi ha colpito che di lei resti quasi solo una foto, quella del libretto universitario, che è diventata la copertina del libro. Raccontare la sua storia, quarant’anni dopo, è un modo per non farla sparire una seconda volta.'
 						]
 					}
 				],
 				riflessione:
-					'La vicenda di Saviano mi ha fatto riflettere sul valore della libertà di parola, che spesso diamo per scontata, soprattutto noi giovani abituati a scrivere tutto sui social. Scrivere la verità può costare molto, ma è uno dei modi più efficaci per difendere la legalità.'
+					'In terza avevo conosciuto le vittime di mafia attraverso Falcone, Borsellino e Francesca Morvillo. Con Rossella Casini ho capito che la mafia distrugge anche vite “normali”, lontane dai tribunali e dai giornali. Ora che sono in quinta, per me la memoria non è solo ricordare i nomi famosi: è dare un volto e una storia anche a chi rischiava di essere dimenticato.',
+				collegamenti: [
+					{
+						etichetta: 'Il libro sul sito Einaudi',
+						href: 'https://www.einaudi.it/catalogo-libri/narrativa-italiana/narrativa-italiana-contemporanea/lamore-mio-non-muore-roberto-saviano-9788806265175/'
+					}
+				]
+			},
+			{
+				slug: 'progetto-patente',
+				icona: '🚗',
+				materia: 'Informatica',
+				titolo: 'Progetto Patente in Python',
+				sottotitolo: 'Un simulatore per esercitarsi con i quiz della patente',
+				descrizione:
+					'In quarta, in Informatica, ho realizzato in Python un simulatore per esercitarsi con i quiz dell’esame di teoria della patente.',
+				concetti: ['Python', 'Educazione stradale', 'Sicurezza', 'Quiz patente'],
+				immagine: {
+					src: '/images/progetto-patente.jpg',
+					alt: 'Un allievo alla guida durante una lezione, con l’istruttore accanto',
+					didascalia: 'Dietro la patente non c’è solo un esame: ci sono regole che proteggono chi sta sulla strada.',
+					fonte: 'Bayut',
+					fonteUrl: 'https://www.bayut.com/mybayut/ar/%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D8%B1%D8%AE%D8%B5%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D8%A8%D9%88%D8%B8%D8%A8%D9%8A/'
+				},
+				sezioni: [
+					{
+						titolo: 'Il progetto',
+						paragrafi: [
+							'In quarta, in Informatica, ho realizzato in Python un simulatore per esercitarsi con i quiz della patente di guida. L’idea era usare la programmazione per uno strumento utile davvero: rispondere alle domande, correggere gli errori e ripassare le regole del Codice della Strada.',
+							'Rispetto al programma in C del codice fiscale, qui il linguaggio era nuovo e il progetto più vicino alla vita di tutti i giorni: la patente è qualcosa che prima o poi riguarda quasi tutti noi studenti.'
+						]
+					},
+					{
+						titolo: 'Il legame con l’Educazione Civica',
+						paragrafi: [
+							'Le regole della strada sono Educazione Civica in pratica: limiti di velocità, precedenze e divieti non sono burocrazia, sono il modo in cui ci proteggiamo a vicenda. Ogni anno in Italia molte persone muoiono in incidenti stradali, spesso per distrazione, velocità o uso del telefono alla guida.',
+							'Prepararsi bene alla teoria significa arrivare alla guida con la testa giusta: conoscere le regole è il primo passo per rispettarle quando si è davvero al volante.'
+						]
+					}
+				],
+				riflessione:
+					'Ora che sono in quinta e la patente è diventata un obiettivo concreto anche per me, questo progetto mi sembra ancora più sensato: la tecnologia può aiutarci a studiare meglio, ma la responsabilità sulla strada resta nostra.',
+				collegamenti: [
+					{
+						etichetta: 'Repository GitHub del simulatore',
+						href: 'https://github.com/EmanueleBianchiDev/Simulatore-Patente-Python'
+					}
+				]
 			},
 			{
 				slug: 'gioco-dazzardo',
@@ -501,6 +535,84 @@ export const anni = [
 					'Appunti di storia in classe',
 					'Brevi articoli storici online'
 				]
+			}
+,
+			{
+				slug: 'social-ethical-problems-it',
+				icona: '🌐',
+				materia: 'Inglese',
+				titolo: 'Social and Ethical Problems in IT',
+				sottotitolo: 'I problemi sociali ed etici dell’informatica (lavoro di inglese)',
+				descrizione:
+					'In quarta, in Inglese, ho affrontato i problemi sociali ed etici legati alla tecnologia: privacy, sorveglianza, dipendenza dai social e intelligenza artificiale.',
+				concetti: ['Privacy', 'Surveillance', 'Social media', 'Artificial intelligence', 'Digital divide'],
+				immagine: {
+					src: '/images/social-ethical-it.jpg',
+					alt: 'Una telecamera di sorveglianza',
+					didascalia: 'Tra sicurezza e privacy: quanto controllo siamo disposti ad accettare?',
+					fonte: 'Wikimedia Commons',
+					fonteUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Segurtasun-kamera.jpg/960px-Segurtasun-kamera.jpg'
+				},
+				sezioni: [
+					{
+						titolo: 'Technology changes society',
+						paragrafi: [
+							'In quarta, in Inglese, abbiamo affrontato i “social and ethical problems” dell’informatica: i problemi che la tecnologia crea nella società e le scelte morali che ci chiede di fare.',
+							'Technology is not neutral: every app, platform and algorithm has effects on people’s lives. The question is not only “can we build it?”, but also “should we build it, and how?”.'
+						]
+					},
+					{
+						titolo: 'Privacy e sorveglianza',
+						paragrafi: [
+							'Il tema che mi ha colpito di più è la privacy. Ogni giorno lasciamo dati ovunque: posizione, ricerche, foto, abitudini. Le aziende li usano per la pubblicità mirata e gli Stati per la sicurezza, ma il confine tra protezione e sorveglianza è sottile.',
+							'Si collega al lavoro sulla sicurezza delle password fatto in terza: proteggere i propri account è importante, ma non basta se poi regaliamo i nostri dati senza leggere cosa accettiamo.'
+						]
+					},
+					{
+						titolo: 'Social, dipendenza e intelligenza artificiale',
+						paragrafi: [
+							'Altri problemi affrontati sono la dipendenza dai social network, progettati per tenerci incollati allo schermo, la disinformazione che si diffonde più veloce delle notizie vere e il divario digitale tra chi ha accesso alla tecnologia e chi no.',
+							'E poi l’intelligenza artificiale: può aiutare in medicina, scuola e lavoro, ma solleva domande su posti di lavoro, responsabilità degli errori e contenuti falsi sempre più realistici.'
+						]
+					}
+				],
+				riflessione:
+					'Questo lavoro mi ha fatto vedere l’informatica da un altro punto di vista: non solo come materia tecnica, ma come forza che cambia la società. Ora che sono in quinta e voglio lavorare in questo campo, penso che un buon informatico debba chiedersi anche quali conseguenze hanno le cose che costruisce.'
+			},
+			{
+				slug: 'alimentazione',
+				icona: '🥗',
+				materia: 'Scienze motorie',
+				titolo: 'Alimentazione',
+				sottotitolo: 'Mangiare bene per stare bene',
+				descrizione:
+					'In quarta, in Scienze motorie, abbiamo affrontato il tema dell’alimentazione: nutrienti, dieta equilibrata e rapporto tra cibo, sport e salute.',
+				concetti: ['Nutrienti', 'Dieta mediterranea', 'Sport', 'Salute', 'Prevenzione'],
+				immagine: {
+					src: '/images/alimentazione.jpg',
+					alt: 'Alimenti tipici della dieta mediterranea: pesce, verdure, frutta e cereali',
+					didascalia: 'La dieta mediterranea: varietà, stagionalità e prodotti semplici.',
+					fonte: 'LiveWell Magazine',
+					fonteUrl: 'https://livewellmagazine.org/author/amelie/page/50/'
+				},
+				sezioni: [
+					{
+						titolo: 'I nutrienti',
+						paragrafi: [
+							'In quarta, in Scienze motorie, abbiamo studiato l’alimentazione partendo dai nutrienti: carboidrati, proteine e grassi ci danno energia e materiali per costruire il corpo, mentre vitamine, sali minerali e acqua regolano tutte le funzioni vitali.',
+							'Nessun alimento da solo basta: una dieta equilibrata deve contenere tutti i nutrienti nelle giuste proporzioni, come mostra la piramide alimentare.'
+						]
+					},
+					{
+						titolo: 'Cibo, sport e salute',
+						paragrafi: [
+							'Il legame con lo sport è diretto: chi si allena ha bisogno di più energia, di proteine per i muscoli e di idratazione costante. Ma vale anche al contrario: mangiare male, con troppi zuccheri, grassi e cibi ultra-processati, aumenta il rischio di obesità, diabete e malattie cardiovascolari.',
+							'La dieta mediterranea, tipica dell’Italia, è considerata uno dei modelli alimentari più sani: cereali, legumi, verdura, frutta, olio d’oliva e pesce, con poca carne rossa.'
+						]
+					}
+				],
+				riflessione:
+					'Per me questo argomento è Educazione Civica perché la salute è un diritto, ma anche una responsabilità: verso noi stessi e verso il sistema sanitario di tutti. Ora che sono in quinta, tra scuola e attività da animatore, cerco di stare più attento a cosa mangio: l’energia per fare tutto viene anche da lì.'
 			}
 		]
 	},

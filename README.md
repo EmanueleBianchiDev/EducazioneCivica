@@ -8,10 +8,13 @@ realizzato con **Svelte 5 & SvelteKit** a partire dalle basi HTML/CSS/JS origina
 
 ## Argomenti
 
-- **3° anno** — Legalità · Mafia in Italia · Francesca Morvillo · Agende Rosse ·
-  Calcolatore di Codice Fiscale (Informatica)
-- **4° anno** — Violenza di genere · Roberto Saviano · Il gioco d'azzardo
-  (Informatica) · Prohibitionism (inglese)
+- **3° anno** — Mafia in Italia · Francesca Morvillo · Agende Rosse (Italiano) ·
+  Calcolatore di Codice Fiscale (Informatica) · Password Security
+  (TPSI e Sistemi)
+- **4° anno** — Violenza di genere · "L'amore mio non muore" (Italiano) ·
+  Progetto Patente · Il gioco d'azzardo (Informatica) · Prohibitionism ·
+  Social and Ethical Problems in IT (Inglese) · Alimentazione
+  (Scienze motorie)
 - **5° anno** — percorso in corso, argomenti da aggiungere durante l'anno
 
 Ogni argomento ha una foto significativa con didascalia e fonte, e i materiali
