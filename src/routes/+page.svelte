@@ -4,7 +4,7 @@
 	import ArgomentoCard from '$lib/components/ArgomentoCard.svelte';
 
 	let ricerca = $state('');
-	let filtroAnno = $state('tutti');
+	let filtroAnno = $state('quarta');
 
 	const risultati = $derived(
 		tuttiGliArgomenti.filter(({ anno, argomento }) => {
@@ -81,8 +81,8 @@
 </section>
 
 <section class="contenitore blocco">
-	<h2 class="sezione-titolo">Tutti gli argomenti</h2>
-	<p class="sezione-sottotitolo">Cerca un argomento o filtra per anno scolastico.</p>
+	<h2 class="sezione-titolo">Progetti recenti</h2>
+	<p class="sezione-sottotitolo">Gli argomenti più recenti, quelli del quarto anno. Tutti gli altri li trovi nelle pagine degli anni.</p>
 
 	<div class="strumenti nascondi-stampa">
 		<input
@@ -91,16 +91,6 @@
 			bind:value={ricerca}
 			aria-label="Cerca un argomento"
 		/>
-		<div class="filtri" role="group" aria-label="Filtra per anno">
-			<button class={{ attivo: filtroAnno === 'tutti' }} onclick={() => (filtroAnno = 'tutti')}>
-				Tutti
-			</button>
-			{#each anni as anno (anno.slug)}
-				<button class={{ attivo: filtroAnno === anno.slug }} onclick={() => (filtroAnno = anno.slug)}>
-					{anno.numero} anno
-				</button>
-			{/each}
-		</div>
 	</div>
 
 	{#if risultati.length > 0}
